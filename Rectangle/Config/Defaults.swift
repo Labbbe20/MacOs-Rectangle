@@ -75,7 +75,7 @@ class Defaults {
         }
         return footprintAlpha.value
     }
-    static let footprintBorderWidth = FloatDefault(key: "footprintBorderWidth", defaultValue: 2)
+    static let footprintBorderWidth = DoubleDefault(key: "footprintBorderWidth", defaultValue: 2)
     static let footprintFade = OptionalBoolDefault(key: "footprintFade")
     static let footprintColor = JSONDefault<CodableColor>(key: "footprintColor")
     static let footprintBlur = BoolDefault(key: "footprintBlur")
@@ -145,8 +145,10 @@ class Defaults {
     static let ignoreShortcutsInMissionControl = BoolDefault(key: "ignoreShortcutsInMissionControl", defaultValue: true)
     static let newWindowAction = StringDefault(key: "newWindowAction")
     static let wasWelcomeDisplayed = BoolDefault(key: "wasWelcomeDisplayed")
+    static let stackAllSkipConfirmation = BoolDefault(key: "stackAllSkipConfirmation")
     static var array: [Default] = [
         launchOnLogin,
+        stackAllSkipConfirmation,
         disabledApps,
         hideMenuBarIcon,
         alternateDefaultShortcuts,
