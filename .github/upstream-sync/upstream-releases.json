@@ -2,6 +2,82 @@
   "upstream_repository": "rxhanson/Rectangle",
   "releases": [
     {
+      "tag_name": "v2.0.7",
+      "name": "v2.0.7",
+      "body": "## What's Changed\r\n* Honor footprintBorderWidth when it is set to 0 by @sikhunit10 in https://github.com/rxhanson/Rectangle/pull/2001\r\n* Add a Stack All Windows action by @MyronKoch in https://github.com/rxhanson/Rectangle/pull/1995\r\n* Keep the Stage Manager inset stable when maximizing windows by @culpen90 in https://github.com/rxhanson/Rectangle/pull/2002\r\n* Allow Layout Helper to trigger from URL scheme actions (opt-in) by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2003\r\n* Prefer the title bar display for windows spanning multiple displays by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2005\r\n* Fix accidental title bar double-clicks when rapidly closing browser tabs by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2006\r\n* Support Choose Apps access on macOS 27.3 by @rxhanson in https://github.com/rxhanson/Rectangle/pull/2022\r\n* Preserve the Larger or Smaller restore setting in JSON configurations by @EmerenSolutions in https://github.com/rxhanson/Rectangle/pull/2020\r\n* Fix incorrect French translations for horizontal thirds by @pomeh in https://github.com/rxhanson/Rectangle/pull/2017\r\n* Point translators to both Xcode string catalogs by @EmerenSolutions in https://github.com/rxhanson/Rectangle/pull/2021\r\n* Translate the Stack All Windows and Choose Apps strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/2014\r\n\r\n## New Contributors\r\n* @sikhunit10 made their first contribution in https://github.com/rxhanson/Rectangle/pull/2001\r\n* @EmerenSolutions made their first contribution in https://github.com/rxhanson/Rectangle/pull/2020\r\n* @pomeh made their first contribution in https://github.com/rxhanson/Rectangle/pull/2017\r\n\r\n**Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0.6...v2.0.7",
+      "draft": false,
+      "prerelease": false,
+      "created_at": "2026-12-22T20:25:36Z",
+      "updated_at": "2026-12-22T20:51:59Z",
+      "published_at": "2026-12-22T20:50:50Z",
+      "assets": [
+        {
+          "id": 923875530,
+          "name": "Rectangle114-109.delta",
+          "size": 2216846,
+          "content_type": "application/octet-stream",
+          "updated_at": "2026-12-22T20:50:46Z",
+          "digest": "sha256:11f3fa63eda3ab1d54d8da7dde8e49f2dd0b2801073598765dfdfadcf4a9d905"
+        },
+        {
+          "id": 923875519,
+          "name": "Rectangle114-110.delta",
+          "size": 2194322,
+          "content_type": "application/octet-stream",
+          "updated_at": "2026-12-22T20:50:46Z",
+          "digest": "sha256:a235ec422799b8358272e8b77fd7b363363a88c95eb66b155c583d441a0bc65d"
+        },
+        {
+          "id": 923875748,
+          "name": "Rectangle114-111.delta",
+          "size": 1953046,
+          "content_type": "application/octet-stream",
+          "updated_at": "2026-12-22T20:50:48Z",
+          "digest": "sha256:47f9c17369e2af400d705827168e737280fe02e08a397df4000f1da6f1c80d07"
+        },
+        {
+          "id": 923875758,
+          "name": "Rectangle114-112.delta",
+          "size": 994154,
+          "content_type": "application/octet-stream",
+          "updated_at": "2026-12-22T20:50:48Z",
+          "digest": "sha256:95bbc4d26f44fafccacad14a233229839093d6960865fa4abde621da6c456bb9"
+        },
+        {
+          "id": 923875817,
+          "name": "Rectangle114-113.delta",
+          "size": 443622,
+          "content_type": "application/octet-stream",
+          "updated_at": "2026-12-22T20:50:49Z",
+          "digest": "sha256:f5402db50a819daedc7fabe1bb26073173e90c59219f13b0e5288a0c2bfb2df3"
+        },
+        {
+          "id": 923875531,
+          "name": "Rectangle2.0.7.dmg",
+          "size": 5452788,
+          "content_type": "application/x-apple-diskimage",
+          "updated_at": "2026-12-22T20:50:48Z",
+          "digest": "sha256:b01cbc6308cbaa9130c80dd51e326abe404eda78e1485c5f090167270173827a"
+        },
+        {
+          "id": 923875528,
+          "name": "Rectangle2.0.7.pkg",
+          "size": 5453952,
+          "content_type": "application/octet-stream",
+          "updated_at": "2026-12-22T20:50:48Z",
+          "digest": "sha256:91ab530053ad6785dbba670e2c66744008f54909596f2fed9a2e42c67ebbc776"
+        },
+        {
+          "id": 923875514,
+          "name": "Rectangle2.0.7.zip",
+          "size": 5575989,
+          "content_type": "application/zip",
+          "updated_at": "2026-12-22T20:50:49Z",
+          "digest": "sha256:f8d41552c7e6eb6baacee332abdd09140ec594aaeeae9b1437fc25654aa8f17b"
+        }
+      ]
+    },
+    {
       "tag_name": "v2.0.6",
       "name": "v2.0.6",
       "body": "## What's Changed\r\n* Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980\r\n* Add Liquid Glass as an optional blur material by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1904\r\n* Fix Swedish translation for \"Left\" by @NENT-Simon in https://github.com/rxhanson/Rectangle/pull/1987\r\n* Translate the Liquid Glass footprint toggle for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1994\r\n* Fit a new snap into the space beside a recently snapped window by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1903\r\n* Add Layout Helper with optional window thumbnails by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1906\r\n* Explain what Rectangle does with accessibility access on the permission screen by @rxhanson in https://github.com/rxhanson/Rectangle/pull/2007\r\n* Translate the 32 missing Spanish (es) strings by @matedor159 in https://github.com/rxhanson/Rectangle/pull/2004\r\n* Translate the 4 missing Brazilian Portuguese (pt-BR) strings by @rafabittt in https://github.com/rxhanson/Rectangle/pull/1996\r\n* Complete the Russian (ru) localization by @aleksei-suholita in https://github.com/rxhanson/Rectangle/pull/1998\r\n* Improve the Ukrainian (uk) localization by @aleksei-suholita in https://github.com/rxhanson/Rectangle/pull/1999\r\n* Complete the Turkish (tr) localization by @tarikkemalyanik in https://github.com/rxhanson/Rectangle/pull/2008\r\n\r\n## New Contributors\r\n* @NENT-Simon made their first contribution in https://github.com/rxhanson/Rectangle/pull/1987\r\n* @matedor159 made their first contribution in https://github.com/rxhanson/Rectangle/pull/2004\r\n* @rafabittt made their first contribution in https://github.com/rxhanson/Rectangle/pull/1996\r\n* @aleksei-suholita made their first contribution in https://github.com/rxhanson/Rectangle/pull/1998\r\n* @tarikkemalyanik made their first contribution in https://github.com/rxhanson/Rectangle/pull/2008\r\n\r\n**Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0.5...v2.0.6",
@@ -150,82 +226,6 @@
           "content_type": "application/zip",
           "updated_at": "2026-11-20T15:33:44Z",
           "digest": "sha256:783ed9edc3ab1fc3627011a8c9ebb974074fab10fee2c3748d556b688e985a50"
-        }
-      ]
-    },
-    {
-      "tag_name": "v2.0.4",
-      "name": "v2.0.4",
-      "body": "## What's Changed\r\n* Keep snap previews translucent with Reduce Transparency by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1898\r\n* Isolate and improve optional window animations by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1886\r\n* Avoid redundant Accessibility writes during ordinary window placement by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1899\r\n* Add mouse button shortcuts for window actions by @harshpatel333 in https://github.com/rxhanson/Rectangle/pull/1895\r\n* Add Persian (fa) localization by @aliafshany in https://github.com/rxhanson/Rectangle/pull/1910\r\n* Keep snap-preview material and geometry in sync by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1900\r\n* Add an option to snap before reaching outer screen edges by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1901\r\n* Sort the stacked-window list alphabetically by @MyronKoch in https://github.com/rxhanson/Rectangle/pull/1909\r\n* Persian: fix right-to-left layout of the accessibility prompt by @aliafshany in https://github.com/rxhanson/Rectangle/pull/1914\r\n* Honor screenEdgeGapTopNotch when it is set to 0 by @efim0v in https://github.com/rxhanson/Rectangle/pull/1911\r\n* Complete the Simplified Chinese (zh-Hans) localization by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1916\r\n* Add regression coverage for Todo placement on offset displays by @culpen90 in https://github.com/rxhanson/Rectangle/pull/1919\r\n* Add full-height vertical sixth window actions by @ehippy in https://github.com/rxhanson/Rectangle/pull/1917\r\n* Complete the Brazilian Portuguese (pt-BR) localization by @OCampezzi in https://github.com/rxhanson/Rectangle/pull/1918\r\n* Ukrainian localization by @lsl87Serhii in https://github.com/rxhanson/Rectangle/pull/1923\r\n* Add a Simplified Chinese README by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1928\r\n* Add a repeated-commands option that switches to the opposite side by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1925\r\n* Fix drag-snap window detection for Emacs 28 by @culpen90 in https://github.com/rxhanson/Rectangle/pull/1926\r\n* Give Debug builds their own bundle identifier by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1927\r\n* Point README to the 2.0 Settings tabs by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1931\r\n* Use a Chinese screenshot in README.zh-Hans.md by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1936\r\n* Document the alwaysAccountForStage hidden preference by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1932\r\n* Minor bug fixes by @rxhanson \r\n\r\n## New Contributors\r\n* @aliafshany made their first contribution in https://github.com/rxhanson/Rectangle/pull/1910\r\n* @efim0v made their first contribution in https://github.com/rxhanson/Rectangle/pull/1911\r\n* @AkiyamaKunka made their first contribution in https://github.com/rxhanson/Rectangle/pull/1916\r\n* @ehippy made their first contribution in https://github.com/rxhanson/Rectangle/pull/1917\r\n* @OCampezzi made their first contribution in https://github.com/rxhanson/Rectangle/pull/1918\r\n* @lsl87Serhii made their first contribution in https://github.com/rxhanson/Rectangle/pull/1923\r\n\r\n**Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0.3...v2.0.4",
-      "draft": false,
-      "prerelease": false,
-      "created_at": "2026-10-20T15:33:06Z",
-      "updated_at": "2026-10-20T19:11:45Z",
-      "published_at": "2026-10-20T18:10:59Z",
-      "assets": [
-        {
-          "id": 660087113,
-          "name": "Rectangle111-105.delta",
-          "size": 2823790,
-          "content_type": "application/octet-stream",
-          "updated_at": "2026-10-20T18:10:43Z",
-          "digest": "sha256:5904a46d7c22a64949948a98d6e788a846ae1f514bf65fe83bd85a8e45656929"
-        },
-        {
-          "id": 660087142,
-          "name": "Rectangle111-107.delta",
-          "size": 802670,
-          "content_type": "application/octet-stream",
-          "updated_at": "2026-10-20T18:10:43Z",
-          "digest": "sha256:93705d8710701ae0f49c27d9aa1eaa60bd1129e0c9df6eb64daa3d4d65201561"
-        },
-        {
-          "id": 660087166,
-          "name": "Rectangle111-108.delta",
-          "size": 799186,
-          "content_type": "application/octet-stream",
-          "updated_at": "2026-10-20T18:10:44Z",
-          "digest": "sha256:d016a02309600a5ce53b339148db253eed3ecc468b9fe8153b4f4e24117093cd"
-        },
-        {
-          "id": 660087188,
-          "name": "Rectangle111-109.delta",
-          "size": 799242,
-          "content_type": "application/octet-stream",
-          "updated_at": "2026-10-20T18:10:44Z",
-          "digest": "sha256:b7bff63c4ec1a4edcd513e09b2e337d41048c893dfbb865da7f9a71c5e0c7543"
-        },
-        {
-          "id": 660087212,
-          "name": "Rectangle111-110.delta",
-          "size": 727630,
-          "content_type": "application/octet-stream",
-          "updated_at": "2026-10-20T18:10:45Z",
-          "digest": "sha256:df9d8925b9430fdecb41170f2194d54a9c61a5a6bd48cf18783dcfb467e6569d"
-        },
-        {
-          "id": 660087282,
-          "name": "Rectangle2.0.4.dmg",
-          "size": 4960820,
-          "content_type": "application/x-diskcopy",
-          "updated_at": "2026-10-20T18:10:47Z",
-          "digest": "sha256:9f820a2e56bd2c27cdda4fb4556de3cbcfcbac052d9eeb2179d49e2dae277abc"
-        },
-        {
-          "id": 660087228,
-          "name": "Rectangle2.0.4.pkg",
-          "size": 4955063,
-          "content_type": "application/octet-stream",
-          "updated_at": "2026-10-20T18:10:46Z",
-          "digest": "sha256:711837f7f5f71e53678fde3d41a78c89f4cb9953736b1e780d04c905d2cf5b4e"
-        },
-        {
-          "id": 660087014,
-          "name": "Rectangle2.0.4.zip",
-          "size": 5080855,
-          "content_type": "application/zip",
-          "updated_at": "2026-10-20T18:10:42Z",
-          "digest": "sha256:0b9b8b11edeb3237e3224c619a6f6bfb5e5996a477048be6ff4b98b0346aedc9"
         }
       ]
     }
